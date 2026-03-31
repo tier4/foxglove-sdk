@@ -17,7 +17,7 @@ syn = { version = "2.0", features = ["full", "extra-traits"] }
 prost-types.workspace = true
 
 [dev-dependencies]
-bytes = "1.4"
+bytes = "1.11"
 foxglove = { path = "../foxglove" }
 prost.workspace = true
 prost-reflect = "0.15.3"
